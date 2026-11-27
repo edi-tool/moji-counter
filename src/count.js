@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // @ts-check
 // 集計ロジック（純粋関数・DOM 非依存）。定義の正本は docs/counting-spec.md。
 // 数える単位は書記素（見た目の1文字）= Intl.Segmenter の grapheme。正規化（NFC 等）はしない。

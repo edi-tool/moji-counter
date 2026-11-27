@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // @ts-check
 // UI: 入力 → 集計 → 描画。本文は保存しない（保存するのは上限などの設定だけ）。
 import { countText, xCount, limitStatus, X_CONFIG } from './count.js';

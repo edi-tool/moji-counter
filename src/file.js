@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // @ts-check
 // ファイル読み込み（TXT の文字コード判定、DOCX の抽出）。失敗は例外（FileReadError）で返し、「0字」と見せない。
 // ファイルはブラウザ内で処理し、外部へ送信しない。DOCX 選択時のみ mammoth を CDN から動的に読み込む。
