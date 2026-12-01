@@ -244,9 +244,14 @@ test.describe('スマホ 390×844（タッチ）', () => {
   test('主要操作のタップ領域は 44px 以上', async ({ page }) => {
     await open(page);
     for (const sel of ['#btn-copy', '#btn-clear', '#btn-open', '#limit', '#basis', '#details summary', '.et-home', '.site-footer a']) {
-      const box = await page.locator(sel).boundingBox();
-      expect(box.height, `${sel} height`).toBeGreaterThanOrEqual(43.5);
-      expect(box.width, `${sel} width`).toBeGreaterThanOrEqual(43.5);
+      const controls = page.locator(sel);
+      expect(await controls.count(), sel).toBeGreaterThan(0);
+      for (const control of await controls.all()) {
+        const box = await control.boundingBox();
+        expect(box, sel).toBeTruthy();
+        expect(box.height, sel).toBeGreaterThanOrEqual(43.5);
+        expect(box.width, sel).toBeGreaterThanOrEqual(43.5);
+      }
     }
   });
 
