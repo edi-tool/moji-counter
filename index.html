@@ -68,6 +68,7 @@ Applies to original code; third-party materials and separately licensed content 
     <script type="module" src="src/app.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">文字数集計へ移動</a>
 <nav class="et-bar" aria-label="現在地">
   <div class="et-bar-inner">
     <a class="et-home" href="https://edi-tool.github.io/"><span class="et-mark" aria-hidden="true"></span>edi-tool</a>
@@ -83,7 +84,7 @@ Applies to original code; third-party materials and separately licensed content 
 
     <noscript><p class="notice">このツールは JavaScript を使います。ブラウザの設定で有効にしてください。</p></noscript>
 
-    <main class="layout">
+    <main id="main-content" tabindex="-1" class="layout">
         <section class="editor" aria-labelledby="h-input">
             <label id="h-input" for="text" class="field-label">文章を貼り付け（または入力）</label>
             <textarea id="text" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="ここに文章を貼り付けると、すぐに数えます。"></textarea>
